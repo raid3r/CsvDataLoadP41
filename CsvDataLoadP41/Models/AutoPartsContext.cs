@@ -24,6 +24,8 @@ public class AutoPartsContext: DbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
+        
+        // Fluent API налаштування 
 
         // Налаштування відносин Product -> Brand
         modelBuilder.Entity<Product>()
